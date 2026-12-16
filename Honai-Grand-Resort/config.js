@@ -15,7 +15,7 @@ var CONFIG = {
   /* ---------- Identitas ---------- */
   namaHotspot: "Honai Grand Resort",
   slogan: "Wi-Fi gratis untuk tamu",
-  logo: "logo.avif",                          // "" = lambang bawaan. Contoh: "logo.png" (PNG transparan, upload ke folder yang sama)
+  logo: "logo.webp",                          // "" = lambang bawaan. Contoh: "logo.png" (PNG transparan, upload ke folder yang sama)
   pengumuman: "",                    // "" = mati. Contoh: "Gangguan jaringan pukul 22.00–23.00"
   footer: "Honai Grand Resort",
 
@@ -24,9 +24,9 @@ var CONFIG = {
   foto: [                            // foto slideshow (upload ke folder foto/). [] = ilustrasi bawaan
     // "foto/1.jpg",
     // "foto/2.jpg",
-        "foto/1.avif",
-        "foto/2.avif",
-        "foto/3.avif",
+        "foto/1.webp",
+        "foto/2.webp",
+        "foto/3.webp",
   ],
   gantiFoto: 3,                      // detik per foto
 
