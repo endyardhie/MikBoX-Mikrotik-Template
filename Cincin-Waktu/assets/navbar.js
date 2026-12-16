@@ -54,7 +54,7 @@
   if (nav) {
     susun();
     // Daftar paket datang belakangan dari MikBoX: tab Paket baru muncul saat isinya ada.
-    if (shop && window.MutationObserver) new MutationObserver(function () { ajak(); susun(); }).observe(shop, { attributes: true, attributeFilter: ['hidden'] });
+    if (shop && window.MutationObserver) new MutationObserver(function () { urutkan(); ajak(); susun(); }).observe(shop, { attributes: true, attributeFilter: ['hidden'] });
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href^="#"]');
       if (!a) return;
@@ -86,6 +86,20 @@
   var sempit = window.matchMedia && matchMedia('(pointer: coarse)').matches;
   document.addEventListener('focusin', function (e) { if (sempit && e.target.matches('input')) root.classList.add('mengetik'); });
   document.addEventListener('focusout', function () { root.classList.remove('mengetik'); });
+
+  // Bahan animasi untuk CSS: --ketik (0–1) = panjang kode yang diketik, --lama (0–1) = urutan masa pakai paket
+  var user = $('username');
+  if (user) {
+    var isi = function () { var n = user.value.trim().length; root.style.setProperty('--ketik', Math.min(n / 8, 1)); root.classList.toggle('sudah-isi', n > 0); };
+    user.addEventListener('input', isi);
+    isi();
+  }
+  function urutkan() {
+    var satuan = { menit: 60, jam: 3600, hari: 86400 }, pk = Array.prototype.slice.call(shop.querySelectorAll('.pkg'));
+    var detik = pk.map(function (p) { var m = /(\d+) (menit|jam|hari)/.exec(p.textContent.replace(p.querySelector('b').textContent, '')); return m ? m[1] * satuan[m[2]] : 0; });
+    var urut = detik.filter(function (d, i) { return detik.indexOf(d) === i; }).sort(function (a, b) { return a - b; });
+    pk.forEach(function (p, i) { p.style.setProperty('--lama', (urut.indexOf(detik[i]) + 1) / urut.length); });
+  }
 
   // Tombol Masuk dimatikan app.js saat data dikirim: tampilkan "sedang menghubungkan"
   if (btn) {

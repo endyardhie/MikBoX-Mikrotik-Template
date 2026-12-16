@@ -1,4 +1,4 @@
-/* Papan-Terminal: harga paket tampil sebagai kepingan papan keberangkatan. MIT. */
+/* Papan-Terminal: harga paket tampil sebagai kepingan papan keberangkatan. */
 (function () {
   var list = document.getElementById('packages');
   if (!list || !window.MutationObserver) return;
@@ -8,7 +8,7 @@
       var text = price.textContent;
       price.setAttribute('role', 'img');
       price.setAttribute('aria-label', text);
-      price.innerHTML = text.split('').map(function (c, i) { return '<i style="--n:' + i + '">' + c + '</i>'; }).join('');
+      price.innerHTML = text.split('').map(function (c, i) { return '<i style="--k:' + i + '">' + c + '</i>'; }).join('');
     });
   }).observe(list, { childList: true });
 })();

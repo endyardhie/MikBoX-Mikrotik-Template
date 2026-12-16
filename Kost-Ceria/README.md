@@ -2,17 +2,18 @@
 
 Author: **Endy Ardhie**
 
-Untuk **kost, kontrakan, homestay, dan rusun**. Halaman adalah gedung kost: tiap bagian satu lantai, paket sebagai
-pintu kamar, dan jendelanya menyala satu per satu saat kode voucher diketik.
+Untuk **kost, kontrakan, homestay, dan rusun**. Gedung kost dengan jemuran dan toren air, jendelanya menyala satu per satu
+saat kode diketik, dan paket sebagai pintu kamar. Navbar berupa pintu yang bergeser ke menu aktif.
 
-Fungsinya sama dengan `New-MikBoX`: login voucher/member (CHAP), trial, beli voucher QRIS lewat MikBoX,
+Halaman login dibagi menjadi empat menu di **navbar bawah**: Masuk, Paket, Bantuan, dan Kontak. Menu yang isinya kosong
+tidak ditampilkan. Fungsinya sama dengan `New-MikBoX`: login voucher/member (CHAP), trial, beli voucher QRIS lewat MikBoX,
 cek voucher, sisa waktu main & masa aktif di halaman status, info/FAQ.
 
 | File | Isi |
 |---|---|
 | `config.js` | **Satu-satunya file yang perlu diedit** (nama, logo, warna, info/FAQ, kontak, MikBoX) |
 | `login.html`, `status.html`, … | Halaman hotspot |
-| `assets/` | `app.js` (mesin, sama di semua template), `konsep.js` (jendela menyala), `style.css`, `md5.js`, `fonts/` |
+| `assets/` | `app.js` (mesin, sama di semua template), `navbar.js` (navbar bawah), `style.css`, `md5.js`, `fonts/` |
 
 ## Pasang
 
@@ -24,7 +25,9 @@ cek voucher, sisa waktu main & masa aktif di halaman status, info/FAQ.
 
 ## Catatan
 
-- Paket, harga, waktu main, dan masa aktif diambil otomatis dari MikBoX.
+- Menu **Paket** muncul setelah `idToko` diisi dan daftar paket berhasil diambil dari MikBoX.
+- Menu **Kontak** muncul bila minimal satu kontak di `config.js` diisi.
+- Animasi mati bila HP meminta gerak dikurangi.
 - Font dan gambar sudah ada di dalam folder, jadi tampil utuh walau pelanggan belum punya internet.
 
 Lisensi: MIT (lihat `LICENSE`). Font di `assets/fonts/` berlisensi SIL OFL 1.1. Ilustrasi dan desain ditulis sendiri untuk MikBoX.

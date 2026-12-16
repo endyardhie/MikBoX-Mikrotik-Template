@@ -1,4 +1,4 @@
-/* Klinik-Teduh: tombol A+ memperbesar semua tulisan dan diingat di perangkat. MIT. */
+/* Klinik-Teduh: tombol A+ memperbesar semua tulisan dan diingat di perangkat. */
 (function () {
   var root = document.documentElement, btn = document.getElementById('huruf'), saved = null;
   function set(big) {

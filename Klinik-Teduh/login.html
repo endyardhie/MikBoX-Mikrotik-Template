@@ -6,17 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="-1">
-<meta name="theme-color" content="#DDEDE4">
+<meta name="theme-color" content="#ddede4">
 <title>Login Hotspot</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="login">
-<header class="kepala"><div class="brand" id="brand"></div><button class="huruf" id="huruf" type="button" aria-label="Perbesar huruf" aria-pressed="false">A<small>+</small></button></header>
-<main class="cols">
-<div class="main">
-  <section class="card login">
-    <ol class="langkah"><li>Ketik kode voucher</li><li>Tekan Masuk</li><li>Internet langsung aktif</li></ol>
+<header class="atas"><div class="brand" id="brand"></div><button class="huruf" id="huruf" type="button" aria-label="Perbesar huruf" aria-pressed="false">A<small>+</small></button></header>
+<main class="layar">
+  <section class="view" id="masuk" aria-label="Masuk">
     <div class="notice" id="notice" hidden></div>
+    <div class="card hero-klinik"><svg class="detak" viewBox="0 0 340 70" preserveAspectRatio="none" aria-hidden="true"><path class="alur" d="M0 40H78l10-12 10 12h18l8 10 14-44 14 58 10-24h22l12-14 12 14h132"/><path class="denyut" pathLength="100" d="M0 40H78l10-12 10 12h18l8 10 14-44 14 58 10-24h22l12-14 12 14h132"/></svg>
+      <ol class="langkah"><li><b>1</b>Ketik kode</li><li><b>2</b>Tekan Masuk</li><li><b>3</b>Internet aktif</li></ol></div>
+    <div class="card login">
     <div class="alert" id="error" role="alert" hidden></div>
     <div class="tabs" id="tabs" role="tablist" hidden>
       <button class="tab" type="button" role="tab" data-mode="voucher" aria-selected="true">Voucher</button>
@@ -41,24 +42,29 @@
         <div class="links"><a id="trialLink" hidden></a></div>
       </div>
     </form>
+    </div>
+    <a class="ajakan" id="ajakan" href="#paket" hidden><span>Belum punya voucher?<b></b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   </section>
-</div>
-<div class="side">
-  <section class="card shop" id="shop" hidden>
-    <div class="section-title"><h2>Beli voucher</h2><span>Bayar dengan QRIS</span></div>
-    <div id="packages"></div>
-    <div class="links"><a id="checkLink"></a></div>
+  <section class="view" id="paket" aria-label="Paket" hidden>
+    <div class="card shop" id="shop" data-isi hidden>
+      <div class="section-title"><h2>Beli voucher</h2><span>Bayar dengan QRIS, langsung aktif</span></div>
+      <div id="packages"></div>
+      <div class="links"><a id="checkLink"></a></div>
+    </div>
   </section>
-  <section class="card info" id="info" hidden>
-    <div class="section-title"><h2 id="infoTitle"></h2></div>
-    <div id="infoList"></div>
+  <section class="view" id="bantuan" aria-label="Bantuan" hidden>
+    <div class="info" id="info" data-isi hidden>
+      <div class="section-title"><h2 id="infoTitle"></h2></div>
+      <div id="infoList"></div>
+    </div>
   </section>
-</div>
+  <section class="view" id="kontak" aria-label="Kontak" hidden>
+    <div class="section-title"><h2>Hubungi kami</h2></div>
+    <div class="social" id="social" data-isi></div>
+  </section>
 </main>
-<footer class="ending">
-  <div class="social" id="social"></div>
-  <p class="foot" id="foot"></p>
-</footer>
+<p class="foot" id="foot"></p>
+<nav class="nav" id="nav" aria-label="Menu utama" hidden></nav>
 
 <!-- RouterOS login target (CHAP hashes the password before it leaves the phone) -->
 <form name="sendin" action="$(link-login-only)" method="post" hidden>
@@ -77,6 +83,7 @@
 <script src="assets/md5.js"></script>
 <script src="config.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/navbar.js"></script>
 <script src="assets/konsep.js"></script>
 </body>
 </html>

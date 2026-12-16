@@ -6,31 +6,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="-1">
-<meta name="theme-color" content="#2457A6">
+<meta name="theme-color" content="#eef3fa">
 <title>Status Hotspot</title>
 $(if refresh-timeout)<meta http-equiv="refresh" content="$(refresh-timeout-secs)">$(endif)
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="status">
-<header class="sampul"><div class="brand" id="brand"></div></header>
-<main class="cols">
-<div class="main">
-  <section class="card status">
+<header class="atas"><div class="brand" id="brand"></div></header>
+<main class="layar">
+  <section class="view" id="status" aria-label="Status">
     <div class="notice" id="notice" hidden></div>
-    <div class="voucher-box"><small>Kode voucher Anda</small><strong id="voucher"></strong></div>
-    <div class="stats" id="stats"></div>
-    <div class="stack">
-      <button class="btn btn-soft" id="copyBtn" type="button"></button>
-      <a class="btn btn-primary" id="browseBtn" hidden>Lanjut browsing</a>
-      <a class="btn btn-ghost" id="logoutBtn"></a>
+    <div class="hero kertas" aria-hidden="true"><span class="spiral"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><svg viewBox="0 0 330 112"><path class="garis" d="M0 28H330M0 56H330M0 84H330"/><path class="margin" d="M34 0V112"/><path class="coret" pathLength="100" d="M50 64c6-26 14-34 16-20s-8 34-2 34 14-44 20-44-8 44 0 44 12-30 20-30-6 30 4 30 12-34 20-34-8 34 2 34 10-22 18-22 0 22 10 22 16-44 24-44-12 44-2 44 12-20 20-20 0 20 10 20 14-30 22-30-4 30 8 30 16-8 24-12"/></svg><svg class="pensil" viewBox="0 0 70 70"><path d="M6 64l5-18L50 7a8 8 0 0 1 12 0l1 1a8 8 0 0 1 0 12L24 59z" fill="#ffc83d"/><path d="M45 12l13 13 5-5a8 8 0 0 0 0-12l-1-1a8 8 0 0 0-12 0z" fill="#f2758a"/><path d="M41 16l13 13 4-4-13-13z" fill="#cfd6e2"/><path d="M6 64l5-18 13 13z" fill="#f7dcb4"/><path d="M6 64l2-7 5 5z" fill="#1c2a4a"/></svg></div>
+    <div class="card status">
+      <div class="voucher-box"><small>Kode voucher Anda</small><strong id="voucher"></strong></div>
+      <div class="stats" id="stats"></div>
+      <div class="stack">
+        <a class="btn btn-primary" id="browseBtn" hidden>Lanjut browsing</a>
+        <button class="btn btn-soft" id="copyBtn" type="button"></button>
+        <a class="btn btn-ghost" id="logoutBtn"></a>
+      </div>
     </div>
   </section>
-</div>
+  <section class="view" id="bantuan" aria-label="Bantuan" hidden>
+    <div class="info" id="info" data-isi hidden>
+      <div class="section-title"><h2 id="infoTitle"></h2></div>
+      <div id="infoList"></div>
+    </div>
+  </section>
+  <section class="view" id="kontak" aria-label="Kontak" hidden>
+    <div class="section-title"><h2>Hubungi kami</h2></div>
+    <div class="social" id="social" data-isi></div>
+  </section>
 </main>
-<footer class="ending">
-  <div class="social" id="social"></div>
-  <p class="foot" id="foot"></p>
-</footer>
+<p class="foot" id="foot"></p>
+<nav class="nav" id="nav" aria-label="Menu utama" hidden></nav>
 <script>
   var HS = {
     username: "$(username)", ip: "$(ip)", mac: "$(mac)", uptime: "$(uptime)",
@@ -41,5 +50,6 @@ $(if refresh-timeout)<meta http-equiv="refresh" content="$(refresh-timeout-secs)
 </script>
 <script src="config.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/navbar.js"></script>
 </body>
 </html>

@@ -6,17 +6,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="-1">
-<meta name="theme-color" content="#DB2B1F">
+<meta name="theme-color" content="#db2b1f">
 <title>Login Hotspot</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="login">
-<div class="teduh"><div class="tenda"></div></div>
-<header class="papan"><div class="brand" id="brand"></div></header>
-<main class="cols">
-<div class="main">
-  <section class="card login">
+<div class="latar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="atas"><div class="brand" id="brand"></div></header>
+<main class="layar">
+  <section class="view" id="masuk" aria-label="Masuk">
     <div class="notice" id="notice" hidden></div>
+    <div class="hero meja" aria-hidden="true"><svg viewBox="0 0 360 92"><g class="uap" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M70 26q-7-7 0-13t0-12"/><path d="M90 26q-7-7 0-13t0-12"/></g><path d="M34 44h92c0 28-16 44-34 46H68C50 88 34 72 34 44z" fill="#fff"/><path d="M38 56h84" class="strip" stroke-width="5"/><path d="M42 44c4-14 20-12 22-4 4-14 24-12 24 0 6-8 18-4 20 4z" fill="#f0b23c"/><path d="M102 38l28-34M110 40l30-32" stroke="#8a4b22" stroke-width="5" stroke-linecap="round"/>
+      <path d="M180 26h50l-6 56a8 8 0 0 1-8 8h-22a8 8 0 0 1-8-8z" fill="#fff" fill-opacity=".75"/><path d="M183 42h44l-4 40a8 8 0 0 1-8 7h-20a8 8 0 0 1-8-7z" fill="#d9772b"/><rect x="191" y="46" width="13" height="13" rx="3" fill="#fff" opacity=".6"/><rect x="205" y="60" width="12" height="12" rx="3" fill="#fff" opacity=".6"/><path d="M211 40l12-38" class="strip" stroke-width="5" stroke-linecap="round"/>
+      <path d="M262 90V62h72v22a6 6 0 0 1-6 6z" class="kotak"/><path d="M262 68h72" stroke="#fff" stroke-width="4"/><path d="M276 62c-6-18 2-28 6-32 2 10 8 16 4 32zM297 62c-2-20 6-30 12-34 0 12 4 20 0 34zM317 62c0-14 6-20 12-22-2 10 0 14-4 22z" fill="#d8301f"/><path d="M281 31l4-9M308 29l5-9M328 41l5-7" stroke="#0f7a3d" stroke-width="4" stroke-linecap="round"/></svg></div>
+    <div class="card login">
     <div class="alert" id="error" role="alert" hidden></div>
     <div class="tabs" id="tabs" role="tablist" hidden>
       <button class="tab" type="button" role="tab" data-mode="voucher" aria-selected="true">Voucher</button>
@@ -41,25 +44,29 @@
         <div class="links"><a id="trialLink" hidden></a></div>
       </div>
     </form>
+    </div>
+    <a class="ajakan" id="ajakan" href="#paket" hidden><span>Belum punya voucher?<b></b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
   </section>
-</div>
-<div class="side">
-  <section class="card shop" id="shop" hidden>
-    <div class="section-title"><h2>Beli voucher</h2><span>Bayar dengan QRIS</span></div>
-    <div id="packages"></div>
-    <div class="links"><a id="checkLink"></a></div>
+  <section class="view" id="paket" aria-label="Paket" hidden>
+    <div class="card shop" id="shop" data-isi hidden>
+      <div class="section-title"><h2>Beli voucher</h2><span>Bayar dengan QRIS, langsung aktif</span></div>
+      <div id="packages"></div>
+      <div class="links"><a id="checkLink"></a></div>
+    </div>
   </section>
-  <section class="card info" id="info" hidden>
-    <div class="section-title"><h2 id="infoTitle"></h2></div>
-    <div id="infoList"></div>
+  <section class="view" id="bantuan" aria-label="Bantuan" hidden>
+    <div class="info" id="info" data-isi hidden>
+      <div class="section-title"><h2 id="infoTitle"></h2></div>
+      <div id="infoList"></div>
+    </div>
   </section>
-</div>
+  <section class="view" id="kontak" aria-label="Kontak" hidden>
+    <div class="section-title"><h2>Hubungi kami</h2></div>
+    <div class="social" id="social" data-isi></div>
+  </section>
 </main>
-<footer class="ending">
-  <svg class="hidangan" viewBox="0 0 304 92" aria-hidden="true"><path d="M20 40h76c0 30-14 44-30 44H50C34 84 20 70 20 40z" fill="#fff"/><path d="M22 52h72" stroke="#1B3FA0" stroke-width="5"/><path d="M28 40c4-14 18-12 20-4 4-14 22-12 22 0 6-8 16-4 18 4z" fill="#F0B23C"/><path d="M42 86h32v6H42z" fill="#1B3FA0"/><path d="M76 34L108 2M84 36L118 8" stroke="#8A4B22" stroke-width="5" stroke-linecap="round"/><path d="M140 22h44l-5 70h-34z" fill="#fff" opacity=".75"/><path d="M142 38h40l-4 50h-32z" fill="#D9772B"/><path d="M152 44h12v12h-12zM163 60h11v11h-11z" fill="#fff" opacity=".6"/><path d="M170 34l12-32" stroke="#DB2B1F" stroke-width="5" stroke-linecap="round"/><path d="M214 92V62h66v30z" fill="#0F7A3D"/><path d="M214 66h66" stroke="#fff" stroke-width="4"/><path d="M226 62c-6-20 2-30 6-34 2 10 8 18 4 34zM246 62c-2-22 6-32 12-36 0 12 4 22 0 36zM264 62c0-14 8-22 14-24-2 10 0 16-4 24z" fill="#DB2B1F"/><path d="M231 30l4-9M257 28l5-9M277 39l5-7" stroke="#0F7A3D" stroke-width="4" stroke-linecap="round"/></svg>
-  <div class="social" id="social"></div>
-  <p class="foot" id="foot"></p>
-</footer>
+<p class="foot" id="foot"></p>
+<nav class="nav" id="nav" aria-label="Menu utama" hidden></nav>
 
 <!-- RouterOS login target (CHAP hashes the password before it leaves the phone) -->
 <form name="sendin" action="$(link-login-only)" method="post" hidden>
@@ -78,5 +85,6 @@
 <script src="assets/md5.js"></script>
 <script src="config.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/navbar.js"></script>
 </body>
 </html>

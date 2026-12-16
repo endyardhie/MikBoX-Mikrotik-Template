@@ -150,6 +150,9 @@ button, a, summary { touch-action: manipulation; }
 @media (max-width: 22rem) { :root { --tepi: .75rem; } .card { padding: 1rem; } .brand h1 { font-size: 1.125rem; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+/* tautan #paket dsb. tidak menggulir halaman saat dimuat ulang */
+.view { scroll-margin-top: 100vh; }
+
 /* ---------- konsep Dompet-Digital ---------- */
 :root {
   --a: #1556d6; --a2: #0b2f86;

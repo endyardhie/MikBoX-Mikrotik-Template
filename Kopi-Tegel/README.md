@@ -2,17 +2,19 @@
 
 Author: **Endy Ardhie**
 
-Untuk **kafe, kedai kopi, dan resto**. Latar lantai tegel kunci, formulir login berupa struk kasir dengan tepi
-sobek yang "tercetak" saat halaman dibuka, uap kopi membentuk ikon Wi-Fi, dan paket tersusun seperti daftar menu.
+Untuk **kafe, kedai kopi, dan resto**. Cangkir kaca terisi kopi saat kode diketik, uapnya membentuk ikon Wi-Fi, dan motif
+tegel kunci jadi latar lembut di kepala halaman. Ukuran cangkir tiap paket mengikuti lama pemakaian. Navbar berupa
+cangkir yang bergeser ke menu aktif.
 
-Fungsinya sama dengan `New-MikBoX`: login voucher/member (CHAP), trial, beli voucher QRIS lewat MikBoX,
+Halaman login dibagi menjadi empat menu di **navbar bawah**: Masuk, Paket, Bantuan, dan Kontak. Menu yang isinya kosong
+tidak ditampilkan. Fungsinya sama dengan `New-MikBoX`: login voucher/member (CHAP), trial, beli voucher QRIS lewat MikBoX,
 cek voucher, sisa waktu main & masa aktif di halaman status, info/FAQ.
 
 | File | Isi |
 |---|---|
 | `config.js` | **Satu-satunya file yang perlu diedit** (nama, logo, warna, info/FAQ, kontak, MikBoX) |
 | `login.html`, `status.html`, … | Halaman hotspot |
-| `assets/` | `app.js` (mesin, sama di semua template), `style.css`, `md5.js`, `fonts/` |
+| `assets/` | `app.js` (mesin, sama di semua template), `navbar.js` (navbar bawah), `style.css`, `md5.js`, `fonts/` |
 
 ## Pasang
 
@@ -24,7 +26,9 @@ cek voucher, sisa waktu main & masa aktif di halaman status, info/FAQ.
 
 ## Catatan
 
-- Paket, harga, waktu main, dan masa aktif diambil otomatis dari MikBoX.
+- Menu **Paket** muncul setelah `idToko` diisi dan daftar paket berhasil diambil dari MikBoX.
+- Menu **Kontak** muncul bila minimal satu kontak di `config.js` diisi.
+- Animasi mati bila HP meminta gerak dikurangi.
 - Font dan gambar sudah ada di dalam folder, jadi tampil utuh walau pelanggan belum punya internet.
 
 Lisensi: MIT (lihat `LICENSE`). Font di `assets/fonts/` berlisensi SIL OFL 1.1. Ilustrasi dan desain ditulis sendiri untuk MikBoX.

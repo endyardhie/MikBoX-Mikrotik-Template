@@ -150,6 +150,9 @@ button, a, summary { touch-action: manipulation; }
 @media (max-width: 22rem) { :root { --tepi: .75rem; } .card { padding: 1rem; } .brand h1 { font-size: 1.125rem; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+/* tautan #paket dsb. tidak menggulir halaman saat dimuat ulang */
+.view { scroll-margin-top: 100vh; }
+
 /* ---------- konsep Kaca-Cair ---------- */
 :root {
   --w1: #1a1240; --w2: #5b1f66; --w3: #c8375f; --w4: #ff7a4a; --w5: #ffc46b;

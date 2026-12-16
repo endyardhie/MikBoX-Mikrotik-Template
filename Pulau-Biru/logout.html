@@ -6,36 +6,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="pragma" content="no-cache">
 <meta http-equiv="expires" content="-1">
-<meta name="theme-color" content="#A9E1F2">
+<meta name="theme-color" content="#a9e1f2">
 <title>Logout</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-page="logout">
-<header class="langit"><div class="brand" id="brand"></div>
-<svg class="pulau" viewBox="0 0 736 176" aria-hidden="true">
-  <path d="M0 176c6-46 40-74 66-46 12-38 52-40 66 4 14-18 34-14 44 42zM520 176c6-40 26-58 46-34 10-52 58-56 72-6 18-34 72-34 98 40z" fill="var(--karang)" opacity=".55"/>
-  <g transform="translate(112)"><path d="M26 176c0-44 18-72 44-72 14 0 22 10 28 24 8-22 22-30 38-28 30 4 40 36 44 76z" fill="var(--pulau)"/><path d="M44 150c2-26 12-36 24-34 10 2 14 14 12 26-12 10-26 12-36 8zM112 136c4-18 14-26 24-22 10 6 12 20 8 32-12 4-24 0-32-10z" fill="var(--pulau2)"/><path d="M14 176c30-12 140-12 178 0z" fill="var(--pasir)"/></g>
-  <g transform="translate(-122)"><path d="M560 176c4-34 18-52 36-50 8-34 24-52 48-50 34 2 48 44 52 100z" fill="var(--pulau)"/><path d="M606 144c4-34 18-54 36-52 14 4 20 26 18 48-16 14-38 16-54 4z" fill="var(--pulau2)"/><path d="M544 176c30-12 140-12 170 0z" fill="var(--pasir)"/></g>
-  <g class="perahu"><path d="M352 92v66M352 94c26 14 36 34 36 54h-36zM346 104c-18 12-28 28-30 44h30z" fill="var(--layar)"/><path d="M352 88v72" stroke="#5A3A22" stroke-width="4"/><path d="M304 156h104l-14 20h-74z" fill="#5A3A22"/><path d="M304 156h104l-3 5h-98z" fill="#fff"/></g>
-</svg>
-</header>
-<div class="permukaan"></div>
-<main class="cols">
-<div class="main">
-  <section class="card center">
+<div class="latar" aria-hidden="true"><span class="surya"></span><svg class="pulau" viewBox="0 0 736 176"><path d="M0 176c6-46 40-74 66-46 12-38 52-40 66 4 14-18 34-14 44 42zM520 176c6-40 26-58 46-34 10-52 58-56 72-6 18-34 72-34 98 40z" fill="var(--karang)" opacity=".55"/><g transform="translate(112)"><path d="M26 176c0-44 18-72 44-72 14 0 22 10 28 24 8-22 22-30 38-28 30 4 40 36 44 76z" fill="var(--pulau)"/><path d="M44 150c2-26 12-36 24-34 10 2 14 14 12 26-12 10-26 12-36 8zM112 136c4-18 14-26 24-22 10 6 12 20 8 32-12 4-24 0-32-10z" fill="var(--pulau2)"/><path d="M14 176c30-12 140-12 178 0z" fill="var(--pasir)"/></g><g transform="translate(-122)"><path d="M560 176c4-34 18-52 36-50 8-34 24-52 48-50 34 2 48 44 52 100z" fill="var(--pulau)"/><path d="M606 144c4-34 18-54 36-52 14 4 20 26 18 48-16 14-38 16-54 4z" fill="var(--pulau2)"/><path d="M544 176c30-12 140-12 170 0z" fill="var(--pasir)"/></g></svg><span class="ombak o1"></span><span class="ombak o2"></span><span class="ombak o3"></span></div>
+<header class="atas"><div class="brand" id="brand"></div></header>
+<main class="layar">
+  <section class="view"><div class="card center">
     <div class="state-icon" id="stateIcon" data-icon="logout"></div>
     <h2>Anda sudah logout</h2>
     <p class="muted">Terima kasih telah memakai layanan kami.</p>
     <div class="stats" id="stats"></div>
     <a class="btn btn-primary" id="againBtn">Login lagi</a>
-  </section>
-</div>
+  </div></section>
 </main>
-<footer class="ending">
-  <svg class="ikan" viewBox="0 0 1440 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff" fill-opacity=".28"><path d="M0 28c14-14 34-14 50 0l14-10v22L50 30c-16 14-36 14-50-2zM-70 56c10-10 24-10 35 0l10-7v15l-10-7c-11 10-25 10-35-1zM-110 22c8-8 20-8 29 0l8-6v13l-8-6c-9 8-21 8-29-1z" transform="scale(-1 1)"/></g></svg>
-  <div class="social" id="social"></div>
-  <p class="foot" id="foot"></p>
-</footer>
+<p class="foot" id="foot"></p>
 <script>
   var HS = { username: "$(username)", uptime: "$(uptime)", bytesIn: "$(bytes-in-nice)", bytesOut: "$(bytes-out-nice)", login: "$(link-login)" };
 </script>

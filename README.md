@@ -35,18 +35,20 @@ Halaman login terasa seperti aplikasi HP: menu **Masuk, Paket, Bantuan, Kontak**
 
 ![Pratinjau 10 template login hotspot MikBoX](pratinjau.webp)
 
+Semua template di bawah ini, kecuali New-MikBoX dan Honai Grand Resort, juga memakai navbar bawah. Gambarnya ikut bergerak saat kode voucher diketik.
+
 | Template | Tampilan | Download & panduan |
 | --- | --- | --- |
 | **[New-MikBoX](New-MikBoX/)** | Modern, pink lembut, pilihan palet, serta mode terang/gelap | [Buka folder](New-MikBoX/) · [Panduan](New-MikBoX/README.md) |
 | **[Honai Grand Resort](Honai-Grand-Resort/)** | Gaya hotel/resort, slideshow foto, panel gradasi, aksen emas, dan empat pilihan warna | [Buka folder](Honai-Grand-Resort/) · [Panduan](Honai-Grand-Resort/README.md) |
-| **[Kopi-Tegel](Kopi-Tegel/)** | **Kafe & resto.** Lantai tegel kunci, struk kasir, paket seperti daftar menu | [Buka folder](Kopi-Tegel/) · [Panduan](Kopi-Tegel/README.md) |
-| **[Arcade-Arena](Arcade-Arena/)** | **Warnet & game.** Mesin dingdong dengan papan lampu, joystick, dan tombol merah | [Buka folder](Arcade-Arena/) · [Panduan](Arcade-Arena/README.md) |
-| **[Kost-Ceria](Kost-Ceria/)** | **Kost & homestay.** Gedung bertingkat, jendela menyala saat kode diketik | [Buka folder](Kost-Ceria/) · [Panduan](Kost-Ceria/README.md) |
-| **[Warung-Tenda](Warung-Tenda/)** | **Warung & RT/RW Net.** Spanduk tenda kaki lima, harga paket paling menonjol | [Buka folder](Warung-Tenda/) · [Panduan](Warung-Tenda/README.md) |
-| **[Buku-Tulis](Buku-Tulis/)** | **Sekolah & kampus.** Sampul buku berlabel, kertas bergaris, paket seperti tabel jadwal | [Buka folder](Buku-Tulis/) · [Panduan](Buku-Tulis/README.md) |
-| **[Klinik-Teduh](Klinik-Teduh/)** | **Klinik & layanan umum.** Huruf besar, panduan 3 langkah, tombol perbesar tulisan | [Buka folder](Klinik-Teduh/) · [Panduan](Klinik-Teduh/README.md) |
-| **[Pulau-Biru](Pulau-Biru/)** | **Wisata pantai.** Pulau dan perahu di permukaan, laut makin dalam saat digulir | [Buka folder](Pulau-Biru/) · [Panduan](Pulau-Biru/README.md) |
-| **[Papan-Terminal](Papan-Terminal/)** | **Terminal, stasiun & travel.** Rambu gantung, boarding pass, papan keberangkatan | [Buka folder](Papan-Terminal/) · [Panduan](Papan-Terminal/README.md) |
+| **[Kopi-Tegel](Kopi-Tegel/)** | **Kafe & resto.** Cangkir kopi terisi saat kode diketik, motif tegel lembut, makin lama paket makin penuh cangkirnya | [Buka folder](Kopi-Tegel/) · [Panduan](Kopi-Tegel/README.md) |
+| **[Arcade-Arena](Arcade-Arena/)** | **Warnet & game.** Stik gim melayang dengan lampu indikator, bar energi per paket, navbar seperti tombol keyboard | [Buka folder](Arcade-Arena/) · [Panduan](Arcade-Arena/README.md) |
+| **[Kost-Ceria](Kost-Ceria/)** | **Kost & homestay.** Jendela gedung menyala satu per satu, paket berupa pintu kamar warna-warni | [Buka folder](Kost-Ceria/) · [Panduan](Kost-Ceria/README.md) |
+| **[Warung-Tenda](Warung-Tenda/)** | **Warung & RT/RW Net.** Atap tenda berayun, harga paket paling menonjol, navbar dengan label harga | [Buka folder](Warung-Tenda/) · [Panduan](Warung-Tenda/README.md) |
+| **[Buku-Tulis](Buku-Tulis/)** | **Sekolah & kampus.** Pensil menulis di buku spiral, paket berupa kertas tempel, navbar kotak alat tulis | [Buka folder](Buku-Tulis/) · [Panduan](Buku-Tulis/README.md) |
+| **[Klinik-Teduh](Klinik-Teduh/)** | **Klinik & layanan umum.** Huruf besar, garis detak, panduan 3 langkah yang menyala, tombol perbesar tulisan | [Buka folder](Klinik-Teduh/) · [Panduan](Klinik-Teduh/README.md) |
+| **[Pulau-Biru](Pulau-Biru/)** | **Wisata pantai.** Pulau dan ombak bergerak, perahu di navbar berlayar ke menu yang dibuka; ada warna senja dan malam | [Buka folder](Pulau-Biru/) · [Panduan](Pulau-Biru/README.md) |
+| **[Papan-Terminal](Papan-Terminal/)** | **Terminal, stasiun & travel.** Tiket dengan bus yang berjalan dari Offline ke Online, harga berkeping, navbar berupa rute halte | [Buka folder](Papan-Terminal/) · [Panduan](Papan-Terminal/README.md) |
 
 Setiap template punya pilihan warna sendiri (lihat `warna` di `config.js`).
 
