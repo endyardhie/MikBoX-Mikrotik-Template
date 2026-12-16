@@ -17,10 +17,22 @@ Repository ini adalah **pusat unduhan template login hotspot untuk pelanggan Mik
 
 ## Pilihan template
 
+![Pratinjau 10 template login hotspot MikBoX](pratinjau.webp)
+
 | Template | Tampilan | Download & panduan |
 | --- | --- | --- |
 | **[New-MikBoX](New-MikBoX/)** | Modern, pink lembut, pilihan palet, serta mode terang/gelap | [Buka folder](New-MikBoX/) · [Panduan](New-MikBoX/README.md) |
 | **[Honai Grand Resort](Honai-Grand-Resort/)** | Gaya hotel/resort, slideshow foto, panel gradasi, aksen emas, dan empat pilihan warna | [Buka folder](Honai-Grand-Resort/) · [Panduan](Honai-Grand-Resort/README.md) |
+| **[Kopi-Tegel](Kopi-Tegel/)** | **Kafe & resto.** Lantai tegel kunci, struk kasir, paket seperti daftar menu | [Buka folder](Kopi-Tegel/) · [Panduan](Kopi-Tegel/README.md) |
+| **[Arcade-Arena](Arcade-Arena/)** | **Warnet & game.** Mesin dingdong dengan papan lampu, joystick, dan tombol merah | [Buka folder](Arcade-Arena/) · [Panduan](Arcade-Arena/README.md) |
+| **[Kost-Ceria](Kost-Ceria/)** | **Kost & homestay.** Gedung bertingkat, jendela menyala saat kode diketik | [Buka folder](Kost-Ceria/) · [Panduan](Kost-Ceria/README.md) |
+| **[Warung-Tenda](Warung-Tenda/)** | **Warung & RT/RW Net.** Spanduk tenda kaki lima, harga paket paling menonjol | [Buka folder](Warung-Tenda/) · [Panduan](Warung-Tenda/README.md) |
+| **[Buku-Tulis](Buku-Tulis/)** | **Sekolah & kampus.** Sampul buku berlabel, kertas bergaris, paket seperti tabel jadwal | [Buka folder](Buku-Tulis/) · [Panduan](Buku-Tulis/README.md) |
+| **[Klinik-Teduh](Klinik-Teduh/)** | **Klinik & layanan umum.** Huruf besar, panduan 3 langkah, tombol perbesar tulisan | [Buka folder](Klinik-Teduh/) · [Panduan](Klinik-Teduh/README.md) |
+| **[Pulau-Biru](Pulau-Biru/)** | **Wisata pantai.** Pulau dan perahu di permukaan, laut makin dalam saat digulir | [Buka folder](Pulau-Biru/) · [Panduan](Pulau-Biru/README.md) |
+| **[Papan-Terminal](Papan-Terminal/)** | **Terminal, stasiun & travel.** Rambu gantung, boarding pass, papan keberangkatan | [Buka folder](Papan-Terminal/) · [Panduan](Papan-Terminal/README.md) |
+
+Setiap template punya pilihan warna sendiri (lihat `warna` di `config.js`).
 
 **[Download seluruh template (.zip)](https://github.com/endyardhie/MikBoX-Mikrotik-Template/archive/refs/heads/main.zip)** — setelah diekstrak, ambil folder template yang ingin digunakan.
 
@@ -59,7 +71,7 @@ Repository ini memuat template, sedangkan aplikasi manager dan payment gateway d
 
 ## Pemasangan
 
-1. **Download dan pilih template.** Ekstrak ZIP, kemudian ambil folder `New-MikBoX` atau `Honai-Grand-Resort`.
+1. **Download dan pilih template.** Ekstrak ZIP, kemudian ambil satu folder template yang Anda pilih.
 2. **Edit `config.js`.** Sesuaikan identitas usaha, tampilan, kontak, serta alamat MikBoX dan `idToko`. Untuk varian resort, sesuaikan juga logo dan foto.
 3. **Upload ke router.** Buka **Winbox → Files**, lalu unggah seluruh folder template beserta asetnya. Simpan salinan halaman hotspot sebelumnya.
 4. **Pilih folder hotspot.** Buka **IP → Hotspot → Server Profiles**, pilih profil yang digunakan, lalu isi **HTML Directory** dengan path folder template sesuai lokasi penyimpanan router.

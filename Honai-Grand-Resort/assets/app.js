@@ -179,9 +179,11 @@
         $('packages').innerHTML = pk.map(function (p) {
           // "Rp10.000 · 5 jam · aktif 3 hari" (play-time limit) or "Rp5.000 · 1 hari" (validity only)
           var play = seconds(p.limit_uptime), valid = seconds(p.validity);
-          var info = [rupiah(p.price), play ? duration(play) : '', valid !== null ? (play ? 'aktif ' : '') + duration(valid) : (p.validity || '')]
+          var time = [play ? duration(play) : '', valid !== null ? (play ? 'aktif ' : '') + duration(valid) : (p.validity || '')]
             .filter(Boolean).join(' · ');
-          return '<div class="pkg"><div class="pkg-ico">' + svg('wifi') + '</div><div class="pkg-info"><b>' + esc(p.title) + '</b><span>' + esc(info) + '</span></div>'
+          var info = '<span class="pkg-price">' + rupiah(p.price) + '</span>'
+            + (time ? '<span class="pkg-dot"> · </span><span class="pkg-time">' + esc(time) + '</span>' : '');
+          return '<div class="pkg"><div class="pkg-ico">' + svg('wifi') + '</div><div class="pkg-info"><b>' + esc(p.title) + '</b><span>' + info + '</span></div>'
             + '<a class="btn btn-primary" href="' + esc(shopUrl(p.profile)) + '">Beli</a></div>';
         }).join('');
         var c = $('checkLink');

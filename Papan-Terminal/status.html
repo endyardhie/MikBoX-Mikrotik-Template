@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Endy Ardhie">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#FFC91F">
+<title>Status Hotspot</title>
+$(if refresh-timeout)<meta http-equiv="refresh" content="$(refresh-timeout-secs)">$(endif)
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="status">
+<header class="rambu"><div class="brand" id="brand"></div></header>
+<main class="cols">
+<div class="main">
+  <section class="card status">
+    <div class="notice" id="notice" hidden></div>
+    <div class="voucher-box"><small>Kode voucher Anda</small><strong id="voucher"></strong></div>
+    <div class="stats" id="stats"></div>
+    <div class="stack">
+      <button class="btn btn-soft" id="copyBtn" type="button"></button>
+      <a class="btn btn-primary" id="browseBtn" hidden>Lanjut browsing</a>
+      <a class="btn btn-ghost" id="logoutBtn"></a>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="ending">
+  <div class="social" id="social"></div>
+  <p class="foot" id="foot"></p>
+</footer>
+<script>
+  var HS = {
+    username: "$(username)", ip: "$(ip)", mac: "$(mac)", uptime: "$(uptime)",
+    timeLeft: "$(session-time-left)", bytesLeft: "$(remain-bytes-total-nice)",
+    bytesIn: "$(bytes-in)", bytesOut: "$(bytes-out)",
+    logout: "$(link-logout)", orig: "$(link-orig)"
+  };
+</script>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/konsep.js"></script>
+</body>
+</html>

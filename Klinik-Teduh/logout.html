@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Endy Ardhie">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#DDEDE4">
+<title>Logout</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="logout">
+<header class="kepala"><div class="brand" id="brand"></div><button class="huruf" id="huruf" type="button" aria-label="Perbesar huruf" aria-pressed="false">A<small>+</small></button></header>
+<main class="cols">
+<div class="main">
+  <section class="card center">
+    <div class="state-icon" id="stateIcon" data-icon="logout"></div>
+    <h2>Anda sudah logout</h2>
+    <p class="muted">Terima kasih telah memakai layanan kami.</p>
+    <div class="stats" id="stats"></div>
+    <a class="btn btn-primary" id="againBtn">Login lagi</a>
+  </section>
+</div>
+</main>
+<footer class="ending">
+  <div class="social" id="social"></div>
+  <p class="foot" id="foot"></p>
+</footer>
+<script>
+  var HS = { username: "$(username)", uptime: "$(uptime)", bytesIn: "$(bytes-in-nice)", bytesOut: "$(bytes-out-nice)", login: "$(link-login)" };
+</script>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/konsep.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Endy Ardhie">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#BFE3F2">
+<title>Login Hotspot</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="login">
+<svg class="atap" viewBox="0 0 408 112" aria-hidden="true">
+  <path d="M300 112V58M356 112V58M292 112h72" stroke="#51657A" stroke-width="6"/><rect x="296" y="14" width="64" height="48" rx="8" fill="#F28A1C"/><path d="M296 30h64M296 46h64" stroke="#C96A0A" stroke-width="3"/><rect x="314" y="6" width="28" height="9" rx="3" fill="#C96A0A"/>
+  <path d="M60 112V36M40 46h40M46 60h28" stroke="#51657A" stroke-width="5"/>
+  <path d="M112 112V62M244 112V62" stroke="#51657A" stroke-width="5"/><path d="M112 66q66 14 132 0" fill="none" stroke="#51657A" stroke-width="2.5"/>
+  <path d="M128 69h30l6 8-7 5v20h-28V82l-7-5z" fill="#fff"/><path d="M172 72h24v28h-9V82h-5v18h-10z" fill="#3D6FB4"/><path d="M208 71h24v22h-24z" fill="#E4586A"/>
+</svg>
+<main class="cols">
+<div class="main">
+<div class="plang"><div class="brand" id="brand"></div></div>
+<div class="jendela" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <section class="card login">
+    <div class="notice" id="notice" hidden></div>
+    <div class="alert" id="error" role="alert" hidden></div>
+    <div class="tabs" id="tabs" role="tablist" hidden>
+      <button class="tab" type="button" role="tab" data-mode="voucher" aria-selected="true">Voucher</button>
+      <button class="tab" type="button" role="tab" data-mode="member" aria-selected="false">Member</button>
+    </div>
+    <form id="loginForm" autocomplete="off">
+      <div class="fields">
+        <div class="field">
+          <label for="username" id="userLabel">Kode voucher</label>
+          <input class="input code" id="username" name="username" value="$(username)" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+        </div>
+        <div class="field" id="passField" hidden>
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input class="input" id="password" type="password" autocomplete="current-password">
+            <button class="eye" id="eye" type="button" aria-label="Tampilkan password"></button>
+          </div>
+        </div>
+      </div>
+      <div class="act">
+        <button class="btn btn-primary" id="loginBtn" type="submit">Masuk</button>
+        <div class="links"><a id="trialLink" hidden></a></div>
+      </div>
+    </form>
+  </section>
+</div>
+<div class="side">
+  <section class="card shop" id="shop" hidden>
+    <div class="section-title"><h2>Beli voucher</h2><span>Bayar dengan QRIS</span></div>
+    <div id="packages"></div>
+    <div class="links"><a id="checkLink"></a></div>
+  </section>
+  <section class="card info" id="info" hidden>
+    <div class="section-title"><h2 id="infoTitle"></h2></div>
+    <div id="infoList"></div>
+  </section>
+</div>
+</main>
+<footer class="ending">
+  <svg class="motor" viewBox="0 0 108 70" aria-hidden="true"><circle cx="22" cy="52" r="15" fill="#1F3247"/><circle cx="22" cy="52" r="6" fill="#C9CED2"/><circle cx="86" cy="52" r="15" fill="#1F3247"/><circle cx="86" cy="52" r="6" fill="#C9CED2"/><path d="M14 36c4-10 12-14 24-14l10 16h14l10-26h10l8 26h-8l-6 14H40c0-10-12-18-26-16z" fill="#E4586A"/><path d="M34 16h26l-3 8H36z" fill="#1F3247"/><path d="M68 6h16" stroke="#1F3247" stroke-width="5" stroke-linecap="round"/></svg>
+  <div class="social" id="social"></div>
+  <p class="foot" id="foot"></p>
+</footer>
+
+<!-- RouterOS login target (CHAP hashes the password before it leaves the phone) -->
+<form name="sendin" action="$(link-login-only)" method="post" hidden>
+  <input type="hidden" name="username">
+  <input type="hidden" name="password">
+  <input type="hidden" name="dst" value="$(link-orig)">
+  <input type="hidden" name="popup" value="true">
+</form>
+
+<script>
+  var HS = {
+    mac: "$(mac)", ip: "$(ip)", login: "$(link-login-only)", dst: "$(link-orig)",
+    error: "$(error)", trial: "$(trial)", chapId: "$(chap-id)", chapChallenge: "$(chap-challenge)"
+  };
+</script>
+<script src="assets/md5.js"></script>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/konsep.js"></script>
+</body>
+</html>

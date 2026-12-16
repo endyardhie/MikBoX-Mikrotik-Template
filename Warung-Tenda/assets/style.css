@@ -1,0 +1,148 @@
+/* Warung-Tenda: spanduk warung tenda kaki lima. MIT.
+   config.js → warna memilih palet (merah, hijau, biru, oranye). */
+@font-face { font-family: "Tenda Sign"; font-weight: 400; font-display: swap; src: url("fonts/TendaSign-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 400; font-display: swap; src: url("fonts/Outfit-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 700; font-display: swap; src: url("fonts/Outfit-Bold.woff2") format("woff2"); }
+
+/* ---------- dasar (sama di semua template) ---------- */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { font-size: 100%; -webkit-text-size-adjust: 100%; }
+html, body { margin: 0; }
+body { min-height: 100vh; font: 400 1rem/1.5 var(--font); color: var(--text); background: var(--bg); overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+h1, h2, p { margin: 0; }
+h1, h2 { font-family: var(--display); line-height: 1.15; overflow-wrap: anywhere; }
+a { color: var(--link); }
+svg { display: block; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.cols { display: flex; flex-direction: column; align-items: center; gap: 1.25rem; padding: 1.25rem 1rem 2rem; }
+.main, .side { width: 100%; max-width: 27.5rem; display: flex; flex-direction: column; gap: 1.25rem; }
+@media (min-width: 60rem) { .cols { flex-direction: row; justify-content: center; align-items: flex-start; gap: 2.5rem; padding-top: 2.5rem; } }
+.card { position: relative; }
+
+.brand { display: flex; align-items: center; gap: .9rem; }
+.brand > div:last-child { min-width: 0; }
+.brand-mark { flex: none; display: grid; place-items: center; width: 3.5rem; height: 3.5rem; overflow: hidden; }
+.brand-mark svg { width: 2rem; height: 2rem; }
+.brand-mark img { width: 100%; height: 100%; object-fit: contain; }
+.notice, .alert { display: flex; gap: .6rem; align-items: flex-start; padding: .7rem .85rem; margin-bottom: 1rem; font-size: .9rem; font-weight: 700; }
+.notice svg { width: 1.15rem; height: 1.15rem; flex: none; margin-top: .1rem; }
+
+.tabs { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 1rem; }
+.tab { min-height: 2.75rem; border: 0; background: none; font-weight: 700; font-size: .95rem; cursor: pointer; }
+.field { margin-bottom: .9rem; }
+.field label { display: block; font-size: .875rem; font-weight: 700; margin-bottom: .35rem; }
+.input-wrap { position: relative; }
+.input { display: block; width: 100%; min-height: 3.25rem; padding: 0 3.25rem 0 1rem; border: 0; border-radius: 0; background: none; font-size: 1.0625rem; -webkit-appearance: none; appearance: none; }
+.input.code { padding-right: 1rem; font-weight: 700; font-size: 1.25rem; letter-spacing: .08em; }
+.eye { position: absolute; right: .25rem; top: .25rem; width: 2.75rem; height: 2.75rem; border: 0; background: none; display: grid; place-items: center; cursor: pointer; }
+.eye svg { width: 1.25rem; height: 1.25rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; width: 100%; min-height: 3.25rem; padding: .25rem 1.25rem; border: 0; font-weight: 700; font-size: 1.0625rem; line-height: 1.2; text-decoration: none; cursor: pointer; background: none; color: inherit; }
+.btn svg { width: 1.2rem; height: 1.2rem; flex: none; }
+.btn[disabled] { opacity: .65; cursor: progress; }
+.links { display: flex; justify-content: center; }
+.links a { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; font-weight: 700; font-size: .95rem; }
+.links svg { width: 1.05rem; height: 1.05rem; }
+
+.section-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .1rem .75rem; margin-bottom: .75rem; }
+.section-title h2 { font-size: 1.3rem; }
+.section-title span { font-size: .875rem; color: var(--muted); }
+.pkg { display: flex; align-items: center; gap: .75rem; }
+.pkg-ico { display: none; }
+.pkg-info { flex: 1; min-width: 0; }
+.pkg-info b { display: block; line-height: 1.25; overflow-wrap: anywhere; }
+.pkg-dot { display: none; }
+.pkg-time { color: var(--muted); font-size: .875rem; }
+.pkg .btn { width: auto; min-height: 2.75rem; padding: 0 1.1rem; font-size: .95rem; }
+
+.voucher-box small { display: block; font-size: .875rem; }
+.voucher-box strong { display: block; font-size: 1.9rem; line-height: 1.25; letter-spacing: .06em; overflow-wrap: anywhere; }
+.stats { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.stat { min-width: 0; text-align: left; }
+.stat small { display: block; font-size: .8125rem; color: var(--muted); }
+.stat b { display: block; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.stat b.mono { font-size: .8125rem; }
+.stat.wide, .stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.stack { display: grid; gap: .7rem; }
+.center { text-align: center; }
+.center .brand { justify-content: center; text-align: left; }
+.center h2 { font-size: 1.5rem; margin-bottom: .35rem; }
+.state-icon { width: 4rem; height: 4rem; margin: 1.25rem auto .9rem; display: grid; place-items: center; }
+.state-icon svg { width: 2rem; height: 2rem; }
+.muted { color: var(--muted); margin-bottom: 1.1rem; }
+
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; min-height: 3rem; padding: .4rem 0; font-weight: 700; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary svg { width: 1.15rem; height: 1.15rem; flex: none; transition: transform .18s; }
+.faq[open] summary svg { transform: rotate(180deg); }
+.faq p, .info-text { padding-bottom: .8rem; font-size: .95rem; color: var(--muted); white-space: pre-line; }
+.info-text { padding-top: .6rem; }
+
+.ending { padding: 0 1rem 1.75rem; text-align: center; }
+.social { display: flex; justify-content: center; gap: .6rem; }
+.social a { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; }
+.social svg { width: 1.25rem; height: 1.25rem; }
+.foot { margin-top: .75rem; font-size: .8125rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- konsep Warung-Tenda ---------- */
+:root {
+  --bg: #FFD02B; --tenda: #DB2B1F; --kain: #FFFFFF; --text: #17233F; --muted: #4A5570;
+  --huruf: #DB2B1F; --bayang: #1B3FA0; --hijau: #0F7A3D; --link: #1B3FA0; --focus: #1B3FA0; --danger: #B3160C;
+  --primary: #0F7A3D; --on-primary: #FFFFFF; --meja: #8A4B22;
+  --font: Outfit, system-ui, sans-serif; --display: "Tenda Sign", Impact, sans-serif;
+  color-scheme: light;
+}
+html[data-color="hijau"]  { --bg: #BFE36B; --tenda: #0F7A3D; --huruf: #0F7A3D; --bayang: #DB2B1F; --hijau: #DB2B1F; --primary: #DB2B1F; }
+html[data-color="biru"]   { --bg: #8FD3F5; --tenda: #1B4FB8; --huruf: #1B4FB8; --bayang: #CF2620; --hijau: #E0A100; --primary: #D4281F; }
+html[data-color="oranye"] { --bg: #FFE3A3; --tenda: #EC6A12; --huruf: #C94B05; --bayang: #17233F; --hijau: #17233F; --primary: #17233F; }
+
+/* Atap terpal */
+.tenda { height: 5.5rem; background: repeating-linear-gradient(90deg, var(--tenda) 0 40px, #fff 40px 80px) center 0; -webkit-mask: linear-gradient(#000, #000) top / 100% calc(100% - 20px) no-repeat, radial-gradient(circle 20px at 50% 0, #000 98%, #0000) center bottom / 40px 20px repeat-x; mask: linear-gradient(#000, #000) top / 100% calc(100% - 20px) no-repeat, radial-gradient(circle 20px at 50% 0, #000 98%, #0000) center bottom / 40px 20px repeat-x; background-position: calc(50% + 20px) 0; -webkit-mask-position: top, 50% 100%; mask-position: top, 50% 100%; }
+.teduh { filter: drop-shadow(0 8px 0 rgba(23, 35, 63, .16)); }
+.papan { padding: 1.1rem 1rem 0; }
+.papan .brand { justify-content: center; max-width: 60rem; margin: 0 auto; }
+.brand-mark { width: 4rem; height: 4rem; border-radius: 50%; background: #fff; color: var(--bayang); border: 4px solid var(--bayang); } .brand-mark:has(img) { border: 0; background: none; border-radius: 0; }
+.brand h1 { font-weight: 400; font-size: clamp(2.1rem, 10.5vw, 4rem); line-height: .98; color: var(--huruf); -webkit-text-stroke: 8px #fff; paint-order: stroke fill; filter: drop-shadow(3px 4px 0 var(--bayang)); }
+.brand p { font-weight: 700; font-size: 1.1rem; margin-top: .45rem; line-height: 1.25; }
+
+/* Spanduk kain, diikat di empat sudut */
+.card { background: var(--kain); padding: 1.9rem 1.2rem 1.8rem; border-radius: 3px; box-shadow: 0 8px 0 rgba(23, 35, 63, .16); background-image: radial-gradient(circle at 14px 14px, var(--bg) 4px, var(--bayang) 4.5px 6.5px, transparent 7px), radial-gradient(circle at calc(100% - 14px) 14px, var(--bg) 4px, var(--bayang) 4.5px 6.5px, transparent 7px), radial-gradient(circle at 14px calc(100% - 14px), var(--bg) 4px, var(--bayang) 4.5px 6.5px, transparent 7px), radial-gradient(circle at calc(100% - 14px) calc(100% - 14px), var(--bg) 4px, var(--bayang) 4.5px 6.5px, transparent 7px); }
+.card::before { content: ""; position: absolute; left: 30px; right: 30px; top: 10px; height: 8px; background: linear-gradient(var(--tenda) 0 5px, transparent 5px 6px, var(--hijau) 6px); }
+.card::after { content: ""; position: absolute; left: 30px; right: 30px; bottom: 10px; height: 8px; background: linear-gradient(var(--hijau) 0 2px, transparent 2px 3px, var(--tenda) 3px); }
+
+.notice, .alert { background: #FFF1BD; border-radius: 6px; } .alert { background: #FFE2DD; color: var(--danger); }
+.tabs { gap: .5rem; }
+.tab { border-radius: 999px; border: 2.5px solid var(--bayang); color: var(--bayang); } .tab[aria-selected="true"] { background: var(--bayang); color: #fff; }
+.input { border: 2.5px solid var(--text); border-radius: 6px; background: #fff; }
+.input:focus { outline: 3px solid var(--focus); outline-offset: 1px; }
+.btn { border-radius: 6px; }
+.btn-primary { background: var(--primary); color: var(--on-primary); font-size: 1.15rem; } .btn-primary:hover { filter: brightness(1.12); }
+.btn-soft { background: #FFF1BD; } .btn-ghost { border: 2.5px solid var(--text); }
+.act .links:has(a:not([hidden])) { margin: .5rem 0 -.5rem; }
+
+/* Harga besar seperti papan menu */
+.section-title { justify-content: center; text-align: center; flex-direction: column; align-items: center; }
+.section-title h2, .center h2 { font-weight: 400; font-size: 1.9rem; color: var(--bayang); }
+#packages { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.25rem, 1fr)); gap: .8rem; }
+.pkg { flex-direction: column; align-items: stretch; text-align: center; gap: .55rem; padding: .8rem .6rem .6rem; border: 2.5px solid var(--text); border-radius: 6px; }
+.pkg-info > span { display: flex; flex-direction: column; }
+/* Harga memakai huruf cetak: angka 2, 3, dan 5 di font spanduk terlalu mirip */
+.pkg-price { font-weight: 700; font-size: clamp(1.15rem, 6vw, 1.7rem); line-height: 1.15; color: var(--huruf); margin: .2rem 0 .15rem; }
+.pkg-time { line-height: 1.3; }
+.pkg .btn { width: 100%; font-size: 1.05rem; }
+.side .links { margin: .7rem 0 -.3rem; }
+.faq + .faq, .faq + .info-text { border-top: 2.5px dashed #C5CBDA; }
+
+.voucher-box { text-align: center; margin-bottom: .9rem; }
+.voucher-box strong { font-size: 2.1rem; color: var(--huruf); }
+.stats { gap: .5rem; margin-bottom: 1rem; } .stat { border: 2px solid #C5CBDA; border-radius: 6px; padding: .5rem .65rem; }
+.state-icon { color: #fff; background: var(--hijau); border-radius: 50%; } .state-icon.bad { background: var(--danger); }
+
+/* Meja warung */
+.ending { padding: 0 0 1.4rem; background: linear-gradient(transparent 5.6rem, var(--meja) 0 6.6rem, #6D3816 0); color: #fff; min-height: 10rem; }
+.hidangan { width: 19rem; max-width: 90%; height: 5.7rem; margin: 0 auto 1.9rem; }
+.social a { background: #fff; color: var(--text); border-radius: 50%; }
+body { display: flex; flex-direction: column; } .cols { flex: 1 0 auto; justify-content: flex-start; padding-bottom: 1.5rem; } @media (min-width: 60rem) { .cols { justify-content: center; padding-top: 1.75rem; } .papan { padding-top: 1.6rem; } }
