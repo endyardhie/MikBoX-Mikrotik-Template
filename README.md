@@ -17,6 +17,22 @@ Repository ini adalah **pusat unduhan template login hotspot untuk pelanggan Mik
 
 ## Pilihan template
 
+### Gaya iOS dengan navbar bawah
+
+![Pratinjau 5 template bergaya iOS dengan navbar bawah](pratinjau-ios.webp)
+
+Halaman login terasa seperti aplikasi HP: menu **Masuk, Paket, Bantuan, Kontak** ada di navbar bawah, lengkap dengan animasi perpindahan.
+
+| Template | Tampilan | Download & panduan |
+| --- | --- | --- |
+| **[Kaca-Cair](Kaca-Cair/)** | **Kafe, hotel & lounge.** Kaca bening ala Liquid Glass di atas wallpaper lipatan warna, pil navbar meregang seperti cairan | [Buka folder](Kaca-Cair/) · [Panduan](Kaca-Cair/README.md) |
+| **[Dompet-Digital](Dompet-Digital/)** | **Penjual voucher, RT/RW Net & acara.** Ala Apple Wallet: kode tercetak di tiket, paket berupa tumpukan kartu; terang/gelap | [Buka folder](Dompet-Digital/) · [Panduan](Dompet-Digital/README.md) |
+| **[Cincin-Waktu](Cincin-Waktu/)** | **Gym, coworking & game center.** Hitam pekat, pulau status yang melebar, cincin sisa waktu | [Buka folder](Cincin-Waktu/) · [Panduan](Cincin-Waktu/README.md) |
+| **[Peta-Sinyal](Peta-Sinyal/)** | **Wisata, taman & area publik.** Peta penuh dengan pin bersinyal, formulir di lembar bawah; terang/gelap | [Buka folder](Peta-Sinyal/) · [Panduan](Peta-Sinyal/README.md) |
+| **[Layar-Utama](Layar-Utama/)** | **Kos, homestay & kantor.** Widget jam dan Wi-Fi, paket sebagai widget, navbar berupa dock aplikasi; terang/gelap | [Buka folder](Layar-Utama/) · [Panduan](Layar-Utama/README.md) |
+
+### Gaya tema usaha
+
 ![Pratinjau 10 template login hotspot MikBoX](pratinjau.webp)
 
 | Template | Tampilan | Download & panduan |

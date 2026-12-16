@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Endy Ardhie">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#bfe3e6">
+<title>Status Hotspot</title>
+$(if refresh-timeout)<meta http-equiv="refresh" content="$(refresh-timeout-secs)">$(endif)
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="status">
+<div class="latar" aria-hidden="true"><svg viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice"><path class="b1" d="M-500 250C-300 120-120 340 60 250S330 90 520 210 760 330 960 200V900H-500z"/><path class="b2" d="M-500 520C-320 400-150 610 70 500S300 380 470 470 760 560 960 440V900H-500z"/><path class="b3" d="M-500 760C-300 660-90 800 110 710S380 620 560 700 780 760 960 680V900H-500z"/></svg></div>
+<header class="atas"><div class="brand" id="brand"></div><button class="theme-btn" id="themeBtn" type="button" aria-label="Ganti mode terang/gelap"></button></header>
+<main class="layar">
+  <section class="view" id="status" aria-label="Status">
+    <div class="notice" id="notice" hidden></div>
+    <div class="widget-baris"><div class="widget widget-jam" id="jam" role="img"><svg viewBox="0 0 140 140" aria-hidden="true"><circle class="jam-muka" cx="70" cy="70" r="67"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(6 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(12 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(18 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(24 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(36 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(42 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(48 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(54 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(66 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(72 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(78 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(84 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(96 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(102 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(108 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(114 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(126 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(132 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(138 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(144 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(156 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(162 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(168 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(174 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(186 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(192 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(198 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(204 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(216 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(222 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(228 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(234 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(246 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(252 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(258 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(264 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(276 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(282 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(288 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(294 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(306 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(312 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(318 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(324 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(336 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(342 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(348 70 70)"/><path class="jam-garis" d="M70 8.5V13" transform="rotate(354 70 70)"/><text class="jam-angka" x="95.0" y="30.9">1</text><text class="jam-angka" x="113.3" y="49.2">2</text><text class="jam-angka" x="120.0" y="74.2">3</text><text class="jam-angka" x="113.3" y="99.2">4</text><text class="jam-angka" x="95.0" y="117.5">5</text><text class="jam-angka" x="70.0" y="124.2">6</text><text class="jam-angka" x="45.0" y="117.5">7</text><text class="jam-angka" x="26.7" y="99.2">8</text><text class="jam-angka" x="20.0" y="74.2">9</text><text class="jam-angka" x="26.7" y="49.2">10</text><text class="jam-angka" x="45.0" y="30.9">11</text><text class="jam-angka" x="70.0" y="24.2">12</text><path class="jarum" id="jJam" stroke-width="5.5" d="M70 70V42"/><path class="jarum" id="jMenit" stroke-width="4" d="M70 70V22"/><path class="jarum jarum-detik" id="jDetik" stroke-width="1.6" d="M70 80V18"/><circle cx="70" cy="70" r="3.4" fill="#f0552b"/></svg></div><div class="widget widget-wifi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path class="gel gel3" d="M1.42 9a16 16 0 0 1 21.16 0"/><path class="gel gel2" d="M5 12.55a11 11 0 0 1 14.08 0"/><path class="gel" d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1.2" fill="currentColor" stroke="none"/></svg><p><small>Terhubung</small>Selamat berselancar</p></div></div>
+    <div class="card status">
+      <div class="voucher-box"><small>Kode voucher Anda</small><strong id="voucher"></strong></div>
+      <div class="stats" id="stats"></div>
+      <div class="stack">
+        <a class="btn btn-primary" id="browseBtn" hidden>Lanjut browsing</a>
+        <button class="btn btn-soft" id="copyBtn" type="button"></button>
+        <a class="btn btn-ghost" id="logoutBtn"></a>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="bantuan" aria-label="Bantuan" hidden>
+    <div class="info" id="info" data-isi hidden>
+      <div class="section-title"><h2 id="infoTitle"></h2></div>
+      <div id="infoList"></div>
+    </div>
+  </section>
+  <section class="view" id="kontak" aria-label="Kontak" hidden>
+    <div class="section-title"><h2>Hubungi kami</h2></div>
+    <div class="social" id="social" data-isi></div>
+  </section>
+</main>
+<p class="foot" id="foot"></p>
+<nav class="nav" id="nav" aria-label="Menu utama" hidden></nav>
+<script>
+  var HS = {
+    username: "$(username)", ip: "$(ip)", mac: "$(mac)", uptime: "$(uptime)",
+    timeLeft: "$(session-time-left)", bytesLeft: "$(remain-bytes-total-nice)",
+    bytesIn: "$(bytes-in)", bytesOut: "$(bytes-out)",
+    logout: "$(link-logout)", orig: "$(link-orig)"
+  };
+</script>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/navbar.js"></script>
+<script src="assets/konsep.js"></script>
+</body>
+</html>

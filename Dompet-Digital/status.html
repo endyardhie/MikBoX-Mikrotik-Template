@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Endy Ardhie">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="pragma" content="no-cache">
+<meta http-equiv="expires" content="-1">
+<meta name="theme-color" content="#f1f1ee">
+<title>Status Hotspot</title>
+$(if refresh-timeout)<meta http-equiv="refresh" content="$(refresh-timeout-secs)">$(endif)
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="status">
+<header class="atas"><div class="brand" id="brand"></div><button class="theme-btn" id="themeBtn" type="button" aria-label="Ganti mode terang/gelap"></button></header>
+<main class="layar">
+  <section class="view" id="status" aria-label="Status">
+    <div class="notice" id="notice" hidden></div>
+    <div class="card status">
+      <div class="voucher-box"><small>Kode voucher Anda</small><strong id="voucher"></strong></div>
+      <div class="stats" id="stats"></div>
+      <div class="stack">
+        <a class="btn btn-primary" id="browseBtn" hidden>Lanjut browsing</a>
+        <button class="btn btn-soft" id="copyBtn" type="button"></button>
+        <a class="btn btn-ghost" id="logoutBtn"></a>
+      </div>
+    </div>
+  </section>
+  <section class="view" id="bantuan" aria-label="Bantuan" hidden>
+    <div class="info" id="info" data-isi hidden>
+      <div class="section-title"><h2 id="infoTitle"></h2></div>
+      <div id="infoList"></div>
+    </div>
+  </section>
+  <section class="view" id="kontak" aria-label="Kontak" hidden>
+    <div class="section-title"><h2>Hubungi kami</h2></div>
+    <div class="social" id="social" data-isi></div>
+  </section>
+</main>
+<p class="foot" id="foot"></p>
+<nav class="nav" id="nav" aria-label="Menu utama" hidden></nav>
+<script>
+  var HS = {
+    username: "$(username)", ip: "$(ip)", mac: "$(mac)", uptime: "$(uptime)",
+    timeLeft: "$(session-time-left)", bytesLeft: "$(remain-bytes-total-nice)",
+    bytesIn: "$(bytes-in)", bytesOut: "$(bytes-out)",
+    logout: "$(link-logout)", orig: "$(link-orig)"
+  };
+</script>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/navbar.js"></script>
+<script src="assets/konsep.js"></script>
+</body>
+</html>
